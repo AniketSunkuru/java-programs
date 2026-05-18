@@ -1,0 +1,9 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "editor.suggest.enabled": true,
+  "[java]": {
+    "editor.suggest.enabled": true,
+    "editor.inlineSuggest.enabled": true
+  },
+  "editor.autoCompletion": "on"
+}
